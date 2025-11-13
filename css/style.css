@@ -1,0 +1,126 @@
+body {
+  background-color: #FFF0F5; 
+  color: #581845; 
+  min-height: 100vh;
+  position: relative;
+  padding-bottom: 200px; 
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+}
+h1 {
+  color: #C7007D; 
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #FFF0F5;
+  text-align: center;
+  margin-top: 1rem;
+  font-family: 'Arial', cursive;
+  font-size: 3.2rem;
+}
+
+/* Estilos para los Widgets Laterales */
+.sidebar-widget {
+  background-color: #ffffff;
+  border: 1px solid #FFC0CB;
+  border-radius: 15px;
+  padding: 1.5em;
+  margin-top: 2em; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.sidebar-widget:not(:first-child) {
+   margin-top: 2em;
+}
+.sidebar-widget h4 {
+  font-family: 'Dancing Script', cursive;
+  color: #C7007D;
+  font-size: 1.8rem;
+  border-bottom: 1px dashed #FFC0CB;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+.sidebar-widget p {
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+.sidebar-widget ul {
+  list-style: none;
+  padding-left: 0;
+}
+.sidebar-widget ul li {
+  margin-bottom: 10px;
+}
+.sidebar-widget ul li a {
+  color: #E4007C;
+  text-decoration: none;
+  font-weight: bold;
+}
+.sidebar-widget ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Figura Motivacional */
+.motivational-figure {
+  position: fixed; 
+  bottom: 180px;
+  right: 25px; 
+  width: 150px; 
+  height: 150px; 
+  background-color: #ffffff; 
+  border: 3px solid #E4007C; 
+  border-radius: 50%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 15px; 
+  box-shadow: 0 5px 15px rgba(199, 0, 125, 0.2); 
+  z-index: 1000; 
+  transform: rotate(10deg); 
+  transition: transform 0.3s ease;
+}
+.motivational-figure:hover {
+  transform: rotate(0deg) scale(1.05); 
+}
+.motivational-figure img {
+  width: 50px; 
+  height: 50px;
+  margin-bottom: 8px;
+}
+.motivational-figure p {
+  font-size: 0.9em;
+  color: #581845;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Footer */
+.main-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #581845; 
+  color: #FFF0F5; 
+  text-align: center;
+  padding: 25px 0;
+  height: 160px; 
+}
+.social-icons {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+.social-icons a {
+  color: #FFF0F5;
+  margin: 0 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.social-icons a:hover {
+  color: #E4007C; 
+}
+.main-footer p {
+  margin: 0;
+  font-size: 0.95em;
+  font-family: 'Quicksand', sans-serif;
+}
